@@ -54,5 +54,7 @@ USER apps
 # Expose the port used by the application (default 8080)
 EXPOSE 8080
 
+ENV AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
 # Command to run the application
 CMD ["./godocapi"]
